@@ -23,7 +23,7 @@
 | ★ | **[Plantelia](https://plantelia.axel-diaz.com)** | Control escolar para primarias y secundarias: asistencias con QR, calificaciones, expedientes y avisos a familias. Funciona sin internet. | Rails · Vue 3 · PostgreSQL · Sidekiq · PWA |
 | ◆ | **[NotchFlow](https://github.com/AxelRGDiaz/NotchFlow)** | El notch de la MacBook convertido en panel: música, calendario, tareas, bandeja con AirDrop y temporizador. | Swift 6 · SwiftUI |
 | ◆ | **[ClatuaTech Tools](https://github.com/AxelRGDiaz/clatuaTools)** | Navaja suiza para técnicos de Windows: instala programas con winget, diagnostica y repara el sistema desde una ventana. | Electron · React · TypeScript |
-| ◆ | **[Converter App](https://k8s.axel-diaz.com)** | Convierte video, audio, imágenes y documentos en cola; el avance llega en vivo al navegador. | Rails · Sidekiq · Turbo Streams · ffmpeg |
+| ◆ | **[Converter App](https://converter.axel-diaz.com)** | Convierte video, audio, imágenes y documentos en cola; el avance llega en vivo al navegador. | Rails · Sidekiq · Turbo Streams · ffmpeg |
 | ◆ | **[axel-diaz.com](https://github.com/AxelRGDiaz/axelDiaz-webSite)** | Mi portafolio, hecho como un RPG de Game Boy. | Next.js · TypeScript |
 
 <sub>★ misión principal &nbsp;·&nbsp; ◆ misión secundaria &nbsp;·&nbsp; casos de estudio completos en <a href="https://www.axel-diaz.com">axel-diaz.com</a></sub>
